@@ -1,0 +1,41 @@
+# Secrets & Environment Variables (CRITICAL: Do NOT commit API keys)
+.env
+.env.local
+*.env
+
+# Python Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Build & Package directories
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Vector Database & Storage
+data/
+storage/
+*.chroma
+*.sqlite3
+
+# IDE & Editor files
+.vscode/
+.idea/
+.obsidian/
+*.swp
+*.swo
+.DS_Store

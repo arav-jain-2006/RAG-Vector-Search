@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hybrid-rag"
+version = "0.1.0"
+description = "Hybrid RAG system with vector + knowledge graph retrieval"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.109.0",
+    "google-genai>=1.0.0",
+    "chromadb>=1.0.0",
+    "sentence-transformers>=3.0.0",
+    "networkx>=3.2",
+    "pydantic>=2.7.0",
+    "python-dotenv>=1.0.0",
+    "pandas>=2.0.0",
+    "gradio>=5.0.0",
+]
+
+[project.scripts]
+hybrid-rag = "app.main:main"
+hybrid-rag-ui = "app.ui:launch_ui"
+
+[tool.pytest.ini_options]
+addopts = "-v"
+pythonpath = "."
+
+[tool.setuptools.packages.find]
+include = ["app*"]
